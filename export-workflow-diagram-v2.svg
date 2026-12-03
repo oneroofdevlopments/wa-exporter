@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="title desc">
+<title id="title">Three steps to export from WhatsApp Web</title>
+<desc id="desc">Open WhatsApp Web, select export options in WA Exporter, then download and check your file.</desc>
+<rect width="900" height="310" rx="24" fill="#10241a"/>
+<g fill="#163c28" stroke="#326747" stroke-width="2">
+<rect x="24" y="24" width="256" height="262" rx="18"/>
+<rect x="322" y="24" width="256" height="262" rx="18"/>
+<rect x="620" y="24" width="256" height="262" rx="18"/>
+</g>
+<g stroke="#25d366" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="105" y="67" width="94" height="69" rx="9"/><path d="M132 151h40m-20-15v15M121 89h61m-61 17h45"/>
+<rect x="406" y="66" width="88" height="86" rx="10"/><path d="M420 88h60m-60 20h60m-60 20h60"/>
+<g fill="#25d366" stroke="#163c28"><circle cx="438" cy="88" r="8"/><circle cx="465" cy="108" r="8"/><circle cx="434" cy="128" r="8"/></g>
+<path d="M720 62h39l19 19v73h-58zM759 62v20h19M735 112h28M749 100v32m-12-12 12 12 12-12"/>
+<path d="M289 155h24m-10-10 10 10-10 10M587 155h24m-10-10 10 10-10 10"/>
+</g>
+<g font-family="system-ui,Arial,sans-serif" text-anchor="middle" fill="#eaf7ee">
+<g font-size="25" font-weight="700"><text x="152" y="199">1. Open WhatsApp</text><text x="450" y="199">2. Choose export</text><text x="748" y="199">3. Save your file</text></g>
+<g font-size="21" fill="#c4d4c8"><text x="152" y="232">Sign in on Web</text><text x="450" y="232">Set format and scope</text><text x="748" y="232">Download and verify</text></g>
+</g>
+</svg>
